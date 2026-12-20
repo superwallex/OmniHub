@@ -80,7 +80,7 @@ OmniHub는 5개 클라이언트 전체와 백엔드 메시지, 오류, 런타임
 **방법 1: 사전 빌드된 포터블 ZIP (권장)**
 1. [GitHub Releases](https://github.com/superwallex/OmniHub/releases) (또는 GitHub Actions 아티팩트)에서 `OmniHub-Windows-x64.zip`을 다운로드합니다.
 2. 압축을 해제한 뒤 `OmniHub\OmniHub.exe`를 실행합니다(Python 런타임, Qt6, FFmpeg 및 브리지 구성 요소 포함).
-3. Windows SmartScreen 경고가 나타나면 **추가 정보 → 실행**을 선택합니다.
+3. 실행하기 전에 공개된 SHA-256 체크섬으로 ZIP 파일을 검증하세요. Windows 경고가 표시되고 확신이 서지 않으면 실행을 중단하고 소스에서 빌드하세요. [코드 서명 정책](../../CODE_SIGNING_POLICY.md)을 참조하세요.
    > *참고*: 사전 빌드된 Windows 바이너리는 상용 코드 서명 인증서 없이 GitHub Actions에서 오픈소스 코드로 자동 빌드됩니다. 서명되지 않은 PyInstaller 패키지에 대해 일부 백신이 휴리스틱 오탐(예: `Python.NetLoader`)을 일으킬 수 있습니다. Releases 페이지의 `SHA256SUMS.txt`로 무결성을 확인하거나 소스에서 직접 실행할 수 있습니다.
 
 **방법 2: 소스에서 로컬 빌드**
@@ -159,6 +159,12 @@ bash android_app/install_release_android.sh   # build & install via ADB
 3. 출력된 `https://xxxx.gradio.live` URL(및 입력한 관리 비밀번호)을 OmniHub 클라이언트에 붙여넣어 연결합니다.
 
 ---
+
+## 코드 서명 정책
+
+[Windows 코드 서명 정책](../../CODE_SIGNING_POLICY.md),
+[Windows 개인정보 처리방침 및 제거 안내](../../PRIVACY.md),
+[Windows 빌드 및 검증 가이드](../windows-build.md)를 참조하세요.
 
 ## 보안 및 인증
 

@@ -80,7 +80,7 @@ OmniHub は全 5 種類のクライアント、バックエンドメッセージ
 **方法 1：ビルド済みポータブル ZIP（推奨）**
 1. [GitHub Releases](https://github.com/superwallex/OmniHub/releases)（または GitHub Actions のアーティファクト）から `OmniHub-Windows-x64.zip` をダウンロードします。
 2. 解凍して `OmniHub\OmniHub.exe` を実行します（Python ランタイム、Qt6、FFmpeg、ブリッジコンポーネントをすべて同梱しています）。
-3. Windows SmartScreen の警告が表示された場合は、**詳細情報 → 実行** を選択してください。
+3. 実行前に公開されている SHA-256 チェックサムで ZIP を検証してください。Windows の警告が出て不安な場合は実行を中止し、ソースからビルドしてください。[コード署名ポリシー](../../CODE_SIGNING_POLICY.md)を参照してください。
    > *注記*: ビルド済みの Windows バイナリは商用コード署名証明書なしで GitHub Actions 上で公開ソースから自動生成されています。未署名の PyInstaller パッケージに対して一部セキュリティソフトが誤検知（例: `Python.NetLoader`）を行う場合があります。Releases ページの `SHA256SUMS.txt` でハッシュを検証するか、ソースコードから実行してください。
 
 **方法 2：ソースからローカルビルド**
@@ -159,6 +159,12 @@ bash android_app/install_release_android.sh   # ビルドして ADB 経由でイ
 3. 出力された `https://xxxx.gradio.live` の URL（および設定した管理パスワード）を OmniHub クライアントに貼り付けて接続します。
 
 ---
+
+## コード署名ポリシー
+
+[Windows コード署名ポリシー](../../CODE_SIGNING_POLICY.md)、
+[Windows プライバシー通知およびアンインストール手順](../../PRIVACY.md)、
+[Windows ビルド・検証ガイド](../windows-build.md)を参照してください。
 
 ## セキュリティと認証
 

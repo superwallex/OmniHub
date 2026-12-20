@@ -78,7 +78,7 @@ OmniHub incluye internacionalización integral (*full-stack*) en los 5 clientes,
 **Opción 1: ZIP portátil precompilado (Recomendado)**
 1. Descarga `OmniHub-Windows-x64.zip` desde [GitHub Releases](https://github.com/superwallex/OmniHub/releases) (o desde los artefactos de GitHub Actions).
 2. Descomprime y ejecuta `OmniHub\OmniHub.exe` (incluye el entorno de Python, Qt6, FFmpeg y los componentes puente).
-3. Si aparece Windows SmartScreen, selecciona **Más información → Ejecutar de todas formas**.
+3. Verifica el archivo ZIP con la suma de verificación SHA-256 publicada antes de ejecutarlo. Si Windows muestra una advertencia y no estás seguro, detente y compila desde el código fuente. Consulta nuestra [política de firma de código](../../CODE_SIGNING_POLICY.md).
    > *Nota*: Los binarios precompilados de Windows se generan de forma transparente mediante GitHub Actions sin certificado comercial de firma de código. Algunos antivirus pueden mostrar falsos positivos heurísticos en paquetes PyInstaller sin firmar (p. ej., `Python.NetLoader`). Puedes verificar la integridad con `SHA256SUMS.txt` en la página Releases o ejecutar desde el código fuente.
 
 **Opción 2: Compilar localmente desde el código fuente**
@@ -157,6 +157,12 @@ bash android_app/install_release_android.sh   # build & install via ADB
 3. Pega la URL resultante `https://xxxx.gradio.live` (y la contraseña de administración que introdujiste) en el cliente de OmniHub para conectar.
 
 ---
+
+## Política de firma de código
+
+Consulta la [política de firma de código de Windows](../../CODE_SIGNING_POLICY.md),
+el [aviso de privacidad y guía de desinstalación de Windows](../../PRIVACY.md)
+y la [guía de compilación y verificación de Windows](../windows-build.md).
 
 ## Seguridad y autenticación
 

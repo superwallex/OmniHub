@@ -160,6 +160,12 @@ bash android_app/install_release_android.sh   # build & install via ADB
 
 ---
 
+## 代码签名政策
+
+请参阅 [Windows 代码签名政策](../../CODE_SIGNING_POLICY.md)、
+[Windows 隐私及卸载说明](../../PRIVACY.md)以及
+[Windows 构建验证指南](../windows-build.md)。
+
 ## 安全与鉴权
 
 完整的安全模型与漏洞报告指引请参阅 [`SECURITY.md`](../../SECURITY.md)。要点如下：
