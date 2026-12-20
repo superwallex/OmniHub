@@ -1,0 +1,35 @@
+name: Feature Request
+description: Suggest an improvement, new model, workflow, or platform enhancement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem does this solve or what workflow would it improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision this feature working.
+    validations:
+      required: true
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Relevant platforms
+      options:
+        - label: Windows / Linux Desktop
+        - label: macOS Native
+        - label: iOS / iPadOS
+        - label: Android
+        - label: Cloud Runtime (app.py / Notebook)
+        - label: Internationalization (i18n)
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Links, references, or screenshots (ensure no sensitive data is visible).

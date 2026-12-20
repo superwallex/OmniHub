@@ -1,0 +1,91 @@
+name: Build OmniHub Windows App
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "VERSION"
+      - "windows_app/**"
+      - "colab_bridge.py"
+      - "app.py"
+      - "runtime_auth.py"
+      - "OmniHub_Server.ipynb"
+      - "locales/**"
+      - ".github/workflows/build-windows.yml"
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows-x64:
+    name: Build Windows x64 Standalone EXE
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: windows_app/requirements-windows.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r windows_app/requirements-windows.txt
+
+      - name: Generate multi-size AppIcon.ico
+        run: python windows_app/generate_icon.py
+
+      - name: Build standalone OmniHub.exe via PyInstaller
+        run: |
+          pyinstaller --noconfirm --clean `
+            --distpath dist `
+            --workpath build/pyinstaller `
+            windows_app/OmniHub.spec
+
+      - name: Smoke-test packaged OmniHub.exe (CLI bridge & native main window)
+        shell: pwsh
+        run: |
+          $outFile = Join-Path $env:RUNNER_TEMP "omnihub_cli_out.txt"
+          $errFile = Join-Path $env:RUNNER_TEMP "omnihub_cli_err.txt"
+          Remove-Item $outFile,$errFile -ErrorAction SilentlyContinue
+          $p = Start-Process -FilePath ".\dist\OmniHub\OmniHub.exe" -ArgumentList "--bridge-cli","auth_status" -Wait -PassThru -RedirectStandardOutput $outFile -RedirectStandardError $errFile
+          $out = Get-Content $outFile -Raw -ErrorAction SilentlyContinue
+          $err = Get-Content $errFile -Raw -ErrorAction SilentlyContinue
+          Write-Host "Bridge CLI exit code: $($p.ExitCode)"
+          Write-Host "Bridge CLI smoke output: $out"
+          if ($err) { Write-Host "Bridge CLI stderr: $err" }
+          if ($p.ExitCode -ne 0 -or -not ($out -match '"ok"')) {
+            throw "OmniHub.exe --bridge-cli smoke test failed!"
+          }
+          & .\windows_app\test_packaged_window.ps1 -ExePath .\dist\OmniHub\OmniHub.exe
+
+      - name: Package OmniHub-Windows-x64.zip
+        shell: pwsh
+        run: |
+          Compress-Archive -Path "dist\OmniHub" -DestinationPath "OmniHub-Windows-x64.zip" -Force
+          Get-Item "OmniHub-Windows-x64.zip" | Select-Object Name, Length
+
+      - name: Upload OmniHub-Windows-x64.zip Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OmniHub-Windows-x64
+          path: OmniHub-Windows-x64.zip
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Attach to GitHub Release (on tag push v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: OmniHub-Windows-x64.zip
+          generate_release_notes: true

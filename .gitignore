@@ -1,0 +1,87 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Private Local iOS & Android Signing Credentials / Internal Notes (NEVER commit)
+/ios_app/APP_STORE_SUBMISSION_GUIDE.md
+/ios_app/archive_appstore_ios.sh
+LocalSigning.xcconfig
+**/LocalSigning.xcconfig
+*.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.certSigningRequest
+AuthKey_*.p8
+android_app/.signing/
+**/.signing/
+**/keystore.properties
+*.jks
+*.keystore
+
+# Compiled macOS, Windows, iOS & Android Application Bundles / Archives (publish via GitHub Releases)
+*.app/
+*.ipa
+*.xcarchive/
+*.apk
+*.aab
+*.dmg
+*.zip
+*.pkg
+*.exe
+build/
+**/build/
+dist/
+Payload/
+*.xcodeproj/project.xcworkspace/
+**/xcuserdata/
+xcuserdata/
+DerivedData/
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+**/local.properties
+.idea/
+*.iml
+
+# Python Virtual Environments & Bytecode
+.venv/
+.venv_win/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node dependencies & TypeScript incremental build cache (never commit node_modules)
+node_modules/
+**/node_modules/
+*.tsbuildinfo
+
+# Secrets, Tokens & Local Credentials (NEVER commit)
+.env
+.env.*
+*token*.json
+*oauth*.json
+*credentials*.json
+pkce_verifier.txt
+
+# Local Generated Media & Temporary Outputs
+outputs/
+models/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.gguf
+*.safetensors
+*.log
+*.tmp
+
+# Internal Promotional Production Assets & Private Project Tracking (NEVER commit)
+promo_assets/
+docs/00-项目管理/

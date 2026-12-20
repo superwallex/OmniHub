@@ -1,0 +1,29 @@
+OmniHub
+Copyright 2026 OmniHub Contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+OmniHub is an independent, community-developed open-source client and
+orchestration studio. It is NOT affiliated with, endorsed by, or sponsored
+by Google LLC, Google Colab, MiniMax, Alibaba Group (Qwen), Meta, or any
+other model or cloud provider.
+
+Third-Party Projects and Attributions
+-------------------------------------
+OmniHub integrates with or invokes the following open-source projects and
+upstream runtimes at user-initiated runtime. This repository does NOT
+bundle model weights or GPL-licensed source code.
+
+- DiffSynth-Studio (https://github.com/modelscope/DiffSynth-Studio)
+- ComfyUI (https://github.com/comfyanonymous/ComfyUI) — GPL-3.0
+  Invoked as a separate process over HTTP/WebSocket inside the user's own VM.
+- ComfyUI-Manager (https://github.com/ltdrdata/ComfyUI-Manager)
+- MiniMax-H3 (https://github.com/MiniMax-AI/MiniMax-H3)
+- Qwen / Tongyi Qianwen (https://github.com/QwenLM)
+- Unsloth (https://github.com/unslothai/unsloth)
+- llama.cpp (https://github.com/ggml-org/llama.cpp)
+- ACE-Step & MMAudio (referenced on demand at runtime)
+- google-colab-cli (https://pypi.org/project/google-colab-cli/)
+
+All trademarks, service marks, and model weights remain the property of
+their respective owners and are governed by their own licenses.

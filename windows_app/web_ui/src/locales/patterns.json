@@ -1,0 +1,323 @@
+{
+  "patterns": [
+    {
+      "regex": "^已无缝接管在线 ComfyUI 画布（(.+?)）$",
+      "repl": {
+        "en": "Reconnected to active ComfyUI canvas (\\1)",
+        "de": "Wieder mit aktivem ComfyUI-Canvas verbunden (\\1)",
+        "fr": "Reconnecté au canevas ComfyUI actif (\\1)",
+        "es": "Reconectado al lienzo ComfyUI activo (\\1)",
+        "ja": "実行中の ComfyUI キャンバスに再接続しました（\\1）",
+        "ko": "실행 중인 ComfyUI 캔버스에 다시 연결됨 (\\1)"
+      }
+    },
+    {
+      "regex": "^ComfyUI 进程已退出 \\(code=([^)]+)\\)，可点击重新启动$",
+      "repl": {
+        "en": "ComfyUI process exited (code=\\1). Click to restart.",
+        "de": "ComfyUI-Prozess beendet (code=\\1). Zum Neustarten klicken.",
+        "fr": "Processus ComfyUI arrêté (code=\\1). Cliquez pour redémarrer.",
+        "es": "Proceso ComfyUI finalizado (code=\\1). Haz clic para reiniciar.",
+        "ja": "ComfyUI プロセスが終了しました（code=\\1）。クリックして再起動してください。",
+        "ko": "ComfyUI 프로세스가 종료됨 (code=\\1). 클릭하여 다시 시작하세요."
+      }
+    },
+    {
+      "regex": "^正在建立 (.+?) 目录软链 \\(models / workflows / output\\)\\.\\.\\.$",
+      "repl": {
+        "en": "Linking \\1 directories (models / workflows / output)...",
+        "de": "Verknüpfe \\1-Verzeichnisse (models / workflows / output)...",
+        "fr": "Liaison des dossiers \\1 (models / workflows / output)...",
+        "es": "Vinculando directorios \\1 (models / workflows / output)...",
+        "ja": "\\1 ディレクトリのシンボリックリンクを作成中（models / workflows / output）...",
+        "ko": "\\1 디렉터리 심볼릭 링크 생성 중 (models / workflows / output)..."
+      }
+    },
+    {
+      "regex": "^正在 8 线程极速下载 (.+?) 至 (.+?)\\.\\.\\.$",
+      "repl": {
+        "en": "8-thread downloading \\1 to \\2...",
+        "de": "8-Thread-Download von \\1 nach \\2...",
+        "fr": "Téléchargement 8 threads de \\1 vers \\2...",
+        "es": "Descarga en 8 hilos de \\1 a \\2...",
+        "ja": "8スレッドで \\1 を \\2 へダウンロード中...",
+        "ko": "8스레드로 \\1 을(를) \\2 (으)로 다운로드 중..."
+      }
+    },
+    {
+      "regex": "^正在下载 (.+?) 至 (.+?)\\.\\.\\.$",
+      "repl": {
+        "en": "Downloading \\1 to \\2...",
+        "de": "Lade \\1 nach \\2 herunter...",
+        "fr": "Téléchargement de \\1 vers \\2...",
+        "es": "Descargando \\1 a \\2...",
+        "ja": "\\1 を \\2 へダウンロード中...",
+        "ko": "\\1 을(를) \\2 (으)로 다운로드 중..."
+      }
+    },
+    {
+      "regex": "^正在准备配齐「(.+?)」（共 (\\d+) 个官方(?:权重|模型文件)）\\.\\.\\.$",
+      "repl": {
+        "en": "Preparing workflow pack \"\\1\" (\\2 official files)...",
+        "de": "Bereite Workflow-Paket \"\\1\" vor (\\2 offizielle Dateien)...",
+        "fr": "Préparation du pack \"\\1\" (\\2 fichiers officiels)...",
+        "es": "Preparando paquete \"\\1\" (\\2 archivos oficiales)...",
+        "ja": "ワークフローパック「\\1」を準備中（公式ファイル \\2 件）...",
+        "ko": "워크플로 팩 \"\\1\" 준비 중 (공식 파일 \\2개)..."
+      }
+    },
+    {
+      "regex": "^正在生成「(.+?)」全中文三步傻瓜注释工作流\\.\\.\\.$",
+      "repl": {
+        "en": "Generating guided workflow templates for \"\\1\"...",
+        "de": "Erstelle geführte Workflow-Vorlagen für \"\\1\"...",
+        "fr": "Génération des modèles de workflow guidés pour \"\\1\"...",
+        "es": "Generando plantillas guiadas para \"\\1\"...",
+        "ja": "「\\1」のガイド付きワークフローテンプレートを生成中...",
+        "ko": "\"\\1\" 가이드 워크플로 템플릿 생성 중..."
+      }
+    },
+    {
+      "regex": "^正在为 (.+?) 启动 8 路并发 HTTP Range 极速下载通道\\.\\.\\.$",
+      "repl": {
+        "en": "Starting 8-thread HTTP Range downloader for \\1...",
+        "de": "Starte 8-Thread-HTTP-Range-Downloader für \\1...",
+        "fr": "Démarrage du téléchargement HTTP Range 8 threads pour \\1...",
+        "es": "Iniciando descarga HTTP Range de 8 hilos para \\1...",
+        "ja": "\\1 の 8スレッド HTTP Range ダウンロードを開始中...",
+        "ko": "\\1 용 8스레드 HTTP Range 다운로더 시작 중..."
+      }
+    },
+    {
+      "regex": "^\\[(\\d+/\\d+)\\] (.+?) 已就绪 \\((.+?)\\)，跳过下载$",
+      "repl": {
+        "en": "[\\1] \\2 ready (\\3), skipping",
+        "de": "[\\1] \\2 bereit (\\3), übersprungen",
+        "fr": "[\\1] \\2 prêt (\\3), ignoré",
+        "es": "[\\1] \\2 listo (\\3), omitiendo",
+        "ja": "[\\1] \\2 準備完了（\\3）、スキップ",
+        "ko": "[\\1] \\2 준비됨 (\\3), 건너뜀"
+      }
+    },
+    {
+      "regex": "^\\[(\\d+/\\d+)\\] 正在 8 线程并发下载 (.+?) \\((.+?)\\)\\.\\.\\.$",
+      "repl": {
+        "en": "[\\1] 8-thread downloading \\2 (\\3)...",
+        "de": "[\\1] 8-Thread-Download \\2 (\\3)...",
+        "fr": "[\\1] Téléchargement 8 threads \\2 (\\3)...",
+        "es": "[\\1] Descargando en 8 hilos \\2 (\\3)...",
+        "ja": "[\\1] 8スレッドで \\2 をダウンロード中（\\3）...",
+        "ko": "[\\1] 8스레드로 \\2 다운로드 중 (\\3)..."
+      }
+    },
+    {
+      "regex": "^正在获取 (.+?) 的分词器与 Processor 配置文件\\.\\.\\.$",
+      "repl": {
+        "en": "Fetching tokenizer & processor configs for \\1...",
+        "de": "Lade Tokenizer- und Processor-Konfiguration für \\1...",
+        "fr": "Récupération des configs tokenizer et processor pour \\1...",
+        "es": "Obteniendo configuración de tokenizer y processor para \\1...",
+        "ja": "\\1 のトークナイザーと Processor 設定を取得中...",
+        "ko": "\\1 토크나이저 및 Processor 설정 가져오는 중..."
+      }
+    },
+    {
+      "regex": "^正在评估显存余量并(?:装载|加载) (.+?) (?:至|到) GPU\\.\\.\\.$",
+      "repl": {
+        "en": "Checking free VRAM and loading \\1 onto GPU...",
+        "de": "Prüfe freien VRAM und lade \\1 auf GPU...",
+        "fr": "Vérification de la VRAM libre et chargement de \\1 sur GPU...",
+        "es": "Comprobando VRAM libre y cargando \\1 en GPU...",
+        "ja": "空き VRAM を確認して \\1 を GPU に読み込み中...",
+        "ko": "여유 VRAM 확인 후 \\1 을(를) GPU에 로드 중..."
+      }
+    },
+    {
+      "regex": "^\\[显存常驻加速\\] 正在将子模块 (.+?) 预热锁入 GPU 显存\\.\\.\\.$",
+      "repl": {
+        "en": "[VRAM Pinning] Locking submodule \\1 into GPU VRAM...",
+        "de": "[VRAM-Fixierung] Sperre Submodul \\1 im GPU-VRAM...",
+        "fr": "[Épinglage VRAM] Verrouillage du sous-module \\1 en VRAM GPU...",
+        "es": "[Fijación VRAM] Bloqueando submódulo \\1 en VRAM GPU...",
+        "ja": "[VRAM 常駐] サブモジュール \\1 を GPU VRAM に固定中...",
+        "ko": "[VRAM 고정] 하위 모듈 \\1 을(를) GPU VRAM에 고정 중..."
+      }
+    },
+    {
+      "regex": "^正在向 Google Colab 申请分配 (.+?) 实例\\.\\.\\.$",
+      "repl": {
+        "en": "Requesting Google Colab \\1 runtime...",
+        "de": "Fordere Google Colab \\1-Laufzeit an...",
+        "fr": "Demande d'exécution Google Colab \\1...",
+        "es": "Solicitando entorno Google Colab \\1...",
+        "ja": "Google Colab \\1 ランタイムをリクエスト中...",
+        "ko": "Google Colab \\1 런타임 요청 중..."
+      }
+    },
+    {
+      "regex": "^成功分配 (.+?) 云端虚拟机！正在等待容器内核就绪\\.\\.\\.$",
+      "repl": {
+        "en": "Allocated \\1 cloud VM! Waiting for kernel startup...",
+        "de": "\\1-Cloud-VM zugewiesen! Warte auf Kernel-Start...",
+        "fr": "VM cloud \\1 allouée ! En attente du noyau...",
+        "es": "VM en la nube \\1 asignada. Esperando inicio del núcleo...",
+        "ja": "\\1 クラウド VM を割り当てました。カーネル起動を待機中...",
+        "ko": "\\1 클라우드 VM 할당됨. 커널 시작 대기 중..."
+      }
+    },
+    {
+      "regex": "^当前已分配实例型号为 \\[(.+?)\\]，正在释放并切换为您选择的 \\[(.+?)\\]\\.\\.\\.$",
+      "repl": {
+        "en": "Current runtime is [\\1], releasing and switching to [\\2]...",
+        "de": "Aktuelle Laufzeit ist [\\1], gebe frei und wechsle zu [\\2]...",
+        "fr": "L'exécution actuelle est [\\1], libération et passage à [\\2]...",
+        "es": "El entorno actual es [\\1], liberando y cambiando a [\\2]...",
+        "ja": "現在のランタイムは [\\1] です。解放して [\\2] に切り替えています...",
+        "ko": "현재 런타임은 [\\1]입니다. 해제 후 [\\2](으)로 전환 중..."
+      }
+    },
+    {
+      "regex": "^正在检查已有实例 \\[(.+?)\\] \\((.+?)\\) 连通性\\.\\.\\.$",
+      "repl": {
+        "en": "Checking connectivity of existing runtime [\\1] (\\2)...",
+        "de": "Prüfe Verbindung zu vorhandener Laufzeit [\\1] (\\2)...",
+        "fr": "Vérification de la connectivité de [\\1] (\\2)...",
+        "es": "Comprobando conectividad de [\\1] (\\2)...",
+        "ja": "既存ランタイム [\\1] (\\2) の接続を確認中...",
+        "ko": "기존 런타임 [\\1] (\\2) 연결 확인 중..."
+      }
+    },
+    {
+      "regex": "^启动超时，日志尾部:\\s*(.*)$",
+      "repl": {
+        "en": "Startup timed out. Recent logs: \\1",
+        "de": "Startzeitüberschreitung. Letzte Protokolle: \\1",
+        "fr": "Délai de démarrage dépassé. Journaux récents : \\1",
+        "es": "Tiempo de inicio agotado. Registros recientes: \\1",
+        "ja": "起動がタイムアウトしました。最新ログ: \\1",
+        "ko": "시작 시간 초과. 최근 로그: \\1"
+      }
+    },
+    {
+      "regex": "^自动下载入库 \\((\\d+) 线程\\): (.+?) -> (.+)$",
+      "repl": {
+        "en": "Auto-downloaded (\\1 threads): \\2 -> \\3",
+        "de": "Automatisch heruntergeladen (\\1 Threads): \\2 -> \\3",
+        "fr": "Téléchargé automatiquement (\\1 threads) : \\2 -> \\3",
+        "es": "Descargado automáticamente (\\1 hilos): \\2 -> \\3",
+        "ja": "自動ダウンロード完了（\\1スレッド）: \\2 -> \\3",
+        "ko": "자동 다운로드 완료 (\\1스레드): \\2 -> \\3"
+      }
+    },
+    {
+      "regex": "^已拦截归档: (.+)$",
+      "repl": {
+        "en": "Archived download: \\1",
+        "de": "Download archiviert: \\1",
+        "fr": "Téléchargement archivé : \\1",
+        "es": "Descarga archivada: \\1",
+        "ja": "ダウンロードを保存しました: \\1",
+        "ko": "다운로드 저장됨: \\1"
+      }
+    },
+    {
+      "regex": "^已取消下载: (.+)$",
+      "repl": {
+        "en": "Cancelled download: \\1",
+        "de": "Download abgebrochen: \\1",
+        "fr": "Téléchargement annulé : \\1",
+        "es": "Descarga cancelada: \\1",
+        "ja": "ダウンロードをキャンセルしました: \\1",
+        "ko": "다운로드 취소됨: \\1"
+      }
+    },
+    {
+      "regex": "^本地成片自动保存目录: (.+)$",
+      "repl": {
+        "en": "Local media auto-save folder: \\1",
+        "de": "Lokaler Auto-Speicherordner: \\1",
+        "fr": "Dossier d'enregistrement automatique local : \\1",
+        "es": "Carpeta local de guardado automático: \\1",
+        "ja": "ローカル自動保存フォルダ: \\1",
+        "ko": "로컬 자동 저장 폴더: \\1"
+      }
+    },
+    {
+      "regex": "^内容已存在，跳过重复落盘: (.+)$",
+      "repl": {
+        "en": "Duplicate content skipped: \\1",
+        "de": "Doppelter Inhalt übersprungen: \\1",
+        "fr": "Contenu en double ignoré : \\1",
+        "es": "Contenido duplicado omitido: \\1",
+        "ja": "重複コンテンツのためスキップしました: \\1",
+        "ko": "중복 콘텐츠 건너뜀: \\1"
+      }
+    }
+  ],
+  "snippets": {
+    "DiT 音视频主干 BF16 ": {
+      "en": "DiT A/V Backbone BF16 ",
+      "de": "DiT A/V-Backbone BF16 ",
+      "fr": "Backbone DiT A/V BF16 ",
+      "es": "Backbone DiT A/V BF16 ",
+      "ja": "DiT A/V バックボーン BF16 ",
+      "ko": "DiT A/V 백본 BF16 "
+    },
+    "多模态编码器 BF16 ": {
+      "en": "Multimodal Encoder BF16 ",
+      "de": "Multimodaler Encoder BF16 ",
+      "fr": "Encodeur multimodal BF16 ",
+      "es": "Codificador multimodal BF16 ",
+      "ja": "マルチモーダルエンコーダー BF16 ",
+      "ko": "멀티모달 인코더 BF16 "
+    },
+    "模型文件 ": {
+      "en": "Model File ",
+      "de": "Modelldatei ",
+      "fr": "Fichier modèle ",
+      "es": "Archivo de modelo ",
+      "ja": "モデルファイル ",
+      "ko": "모델 파일 "
+    },
+    "权重分片 ": {
+      "en": "Weight Shard ",
+      "de": "Gewichts-Shard ",
+      "fr": "Fragment de poids ",
+      "es": "Fragmento de pesos ",
+      "ja": "重みシャード ",
+      "ko": "가중치 샤드 "
+    },
+    "编码器 ": {
+      "en": "Text Encoder ",
+      "de": "Text-Encoder ",
+      "fr": "Encodeur texte ",
+      "es": "Codificador de texto ",
+      "ja": "テキストエンコーダー ",
+      "ko": "텍스트 인코더 "
+    },
+    "Google Drive 自动软链持久化": {
+      "en": "Google Drive Auto-Symlink Persistence",
+      "de": "Google Drive Auto-Symlink-Persistenz",
+      "fr": "Persistance auto Google Drive (lien symbolique)",
+      "es": "Persistencia automática Google Drive",
+      "ja": "Google Drive 自動シンボリックリンク永続化",
+      "ko": "Google Drive 자동 심볼릭 링크 영구 저장"
+    },
+    "Google Drive 实时软链挂载": {
+      "en": "Google Drive Live Symlink Mounted",
+      "de": "Google Drive Live-Symlink eingehängt",
+      "fr": "Lien symbolique Google Drive monté",
+      "es": "Enlace simbólico Google Drive montado",
+      "ja": "Google Drive リアルタイムマウント済み",
+      "ko": "Google Drive 실시간 마운트됨"
+    },
+    "实例本地高速存储": {
+      "en": "Instance Local High-Speed Storage",
+      "de": "Lokaler Hochgeschwindigkeitsspeicher",
+      "fr": "Stockage local haute vitesse",
+      "es": "Almacenamiento local de alta velocidad",
+      "ja": "インスタンスローカル高速ストレージ",
+      "ko": "인스턴스 로컬 고속 스토리지"
+    }
+  }
+}
