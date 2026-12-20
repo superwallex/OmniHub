@@ -79,6 +79,7 @@ OmniHub ships with full-stack internationalization across all 5 clients, backend
 1. Download `OmniHub-Windows-x64.zip` from [GitHub Releases](https://github.com/superwallex/OmniHub/releases) (or GitHub Actions artifacts).
 2. Extract and run `OmniHub\OmniHub.exe` (includes Python runtime, Qt6, FFmpeg, and bridge components).
 3. If Windows SmartScreen appears, select **More info → Run anyway**.
+   > *Note*: Prebuilt Windows binaries are built transparently via GitHub Actions without a commercial code-signing certificate. Some antivirus engines may trigger heuristic false positives on unsigned PyInstaller bundles (e.g., `Python.NetLoader`). You can verify integrity against `SHA256SUMS.txt` on the Releases page or run from source.
 
 **Option 2: Build Locally from Source**
 ```bat

@@ -81,6 +81,7 @@ OmniHub 全栈支持多语言，覆盖全部 5 端客户端、后端提示、报
 1. 从 [GitHub Releases](https://github.com/superwallex/OmniHub/releases)（或 GitHub Actions 构建产物）下载 `OmniHub-Windows-x64.zip`。
 2. 解压后运行 `OmniHub\OmniHub.exe`（已内置 Python 运行时、Qt6、FFmpeg 及桥接组件）。
 3. 如触发 Windows SmartScreen 提示，请选择 **更多信息 → 仍要运行**。
+   > *说明*：预编译 Windows 包由 GitHub Actions 基于开源源码自动构建，暂未配置商业代码签名证书，部分安全软件可能对未签名的 PyInstaller 程序产生启发式误报（如 `Python.NetLoader`）。可对照 Releases 页面的 `SHA256SUMS.txt` 校验文件完整性，或直接从源码运行。
 
 **方式二：从源码本地构建**
 ```bat

@@ -81,6 +81,7 @@ OmniHub는 5개 클라이언트 전체와 백엔드 메시지, 오류, 런타임
 1. [GitHub Releases](https://github.com/superwallex/OmniHub/releases) (또는 GitHub Actions 아티팩트)에서 `OmniHub-Windows-x64.zip`을 다운로드합니다.
 2. 압축을 해제한 뒤 `OmniHub\OmniHub.exe`를 실행합니다(Python 런타임, Qt6, FFmpeg 및 브리지 구성 요소 포함).
 3. Windows SmartScreen 경고가 나타나면 **추가 정보 → 실행**을 선택합니다.
+   > *참고*: 사전 빌드된 Windows 바이너리는 상용 코드 서명 인증서 없이 GitHub Actions에서 오픈소스 코드로 자동 빌드됩니다. 서명되지 않은 PyInstaller 패키지에 대해 일부 백신이 휴리스틱 오탐(예: `Python.NetLoader`)을 일으킬 수 있습니다. Releases 페이지의 `SHA256SUMS.txt`로 무결성을 확인하거나 소스에서 직접 실행할 수 있습니다.
 
 **방법 2: 소스에서 로컬 빌드**
 ```bat

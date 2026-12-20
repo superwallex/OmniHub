@@ -81,6 +81,7 @@ OmniHub は全 5 種類のクライアント、バックエンドメッセージ
 1. [GitHub Releases](https://github.com/superwallex/OmniHub/releases)（または GitHub Actions のアーティファクト）から `OmniHub-Windows-x64.zip` をダウンロードします。
 2. 解凍して `OmniHub\OmniHub.exe` を実行します（Python ランタイム、Qt6、FFmpeg、ブリッジコンポーネントをすべて同梱しています）。
 3. Windows SmartScreen の警告が表示された場合は、**詳細情報 → 実行** を選択してください。
+   > *注記*: ビルド済みの Windows バイナリは商用コード署名証明書なしで GitHub Actions 上で公開ソースから自動生成されています。未署名の PyInstaller パッケージに対して一部セキュリティソフトが誤検知（例: `Python.NetLoader`）を行う場合があります。Releases ページの `SHA256SUMS.txt` でハッシュを検証するか、ソースコードから実行してください。
 
 **方法 2：ソースからローカルビルド**
 ```bat
